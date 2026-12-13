@@ -1,4 +1,4 @@
-# zimgai.org
+# ZimgAI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,103 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-zimgai.org is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://zimgai.org
+ZimgAI provides a text‑to‑image generation service that emphasizes repeatable seeds, allowing users to recreate exact images by preserving the seed value. The platform offers multiple AI models such as Flux, Z‑Image Turbo, and Qwen Image, with pricing plans for individual creators and teams. Users can manage credits, create version trees of prompts, and access tools like prompt‑to‑image, negative‑prompt generation, and seed‑based image variations. The service includes documentation, a pricing page, a blog, and a support portal, and it operates under its own terms of service and privacy policy.
+
+**Areas:** AI · Image Generation · Text-to-Image · Seeded Images · Creative Tools
+
+## ZimgAI on APIs.io
+
+Everything profiled for ZimgAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zimgai-org/](https://apis.io/providers/zimgai-org/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ZimgAI MCP Server](https://apis.io/apis/zimgai-org/zimgai-mcp-server/) — MCP server providing image generation, seed locking, editing, upscaling and credit management via a JSON-RPC style API.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ZimgAI Domain Security](https://apis.io/security/zimgai-org/zimgai-org-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ZimgAI Plans Pricing](https://apis.io/plans/zimgai-org/zimgai-org-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zimgai.org)
+- [Documentation](https://zimgai.org/mcp-server)
+- [Pricing](https://zimgai.org/pricing)
+- [Sign up](https://zimgai.org/sign-up?callbackUrl=%2F%23editor)
+- [Support](https://zimgai.org/support)
+- [Blog](https://zimgai.org/blog)
+- [Terms of service](https://zimgai.org/terms-of-service)
+- [Privacy policy](https://zimgai.org/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 24.4** — emerging · rubric 0.30.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 59.1 |
+
+**Agent readiness 24.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zimgai-org/](https://apis.io/providers/zimgai-org/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ZimgAI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zimgai-org/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
